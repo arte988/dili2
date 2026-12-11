@@ -59,6 +59,4 @@ Los pasos detallados están en [README.md](README.md).
 
 ## Git y publicación
 
-La carpeta tiene un repositorio Git aislado, con el remoto `https://github.com/arte988/dili.git`. El commit inicial de la aplicación es `2581d6e` (`feat: inicia dili con flujo de marketing completo`); el reporte se agregó después.
-
-La rama `main` se publicó correctamente en `origin/main`. Git estaba usando una credencial distinta a la cuenta activa `arte988`; se configuró el helper de GitHub CLI únicamente en este repositorio para completar la subida. No se modificó ni publicó nada en otros repositorios.
+La carpeta tiene un repositorio Git aislado, con el remoto actual `https://github.com/arte988/dili2.git`. Se creó el repo público `arte988/dili2` y se publicará allí la rama `main`, conservando los archivos y el historial local. El repo `arte988/dili` no se modificó en este paso.
